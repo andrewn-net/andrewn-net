@@ -13,9 +13,9 @@
 ## Tools I build with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tools-light.svg">
-  <img src="./assets/tools-light.svg" alt="Tools I build with: Python, TypeScript, JavaScript, PowerShell, React, Next.js, Vite, Tailwind CSS, Node.js, SQLite, Supabase, Vercel, GitHub, Slack, OpenAI, Google Gemini, LangChain, Cursor">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tools-v2-light.svg">
+  <img src="./assets/tools-v2-light.svg" alt="Tools I build with: Python, TypeScript, JavaScript, PowerShell, React, Next.js, Vite, Tailwind CSS, Node.js, SQLite, Supabase, Vercel, GitHub, Slack, OpenAI, Google Gemini, LangChain, Cursor">
 </picture>
 
 <br>
